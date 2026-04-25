@@ -1,0 +1,13 @@
+# Rust build artifacts
+/target/
+
+# Local/editor noise
+*.rs.bk
+*.swp
+.DS_Store
+.idea/
+.vscode/
+
+# Runtime/local env
+.env
+.failed
